@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Post Office Info</title>
+  </head>
+  <body>
+    <div class="banner">
+      <div class="img-part">
+        <h2>Post Office Application.</h2>
+        <p>
+          This Application Allows you to extract information about the nearest
+          Post Offices, based on your location.
+        </p>
+        <img src="./banner.svg" alt="" />
+      </div>
+      <div class="yourIp">
+        <div>
+          <p>Your Current IP Address is <span id="ip-address"></span></p>
+          <button id="start">Get Started</button>
+        </div>
+      </div>
+    </div>
+    <div class="maincontent">
+      <div class="details">
+        <p>IP Address :<span id="ip-address"></span></p>
+        <div class="ipdetails"></div>
+        <div class="mapcontainer">
+          <h1>Your Current Location</h1>
+          <div class="map"></div>
+        </div>
+      </div>
+      <div class="moreinfo">
+        <h2>More Information About You</h2>
+        <div class="timezoneinfo"></div>
+      </div>
+      <div class="postofficeDetails">
+        <h2>Post Offices Near You</h2>
+        <div class="search">
+          <input type="text" id="searchBox" placeholder="Search By Name" />
+          <img src="./searchIcon.svg" id="searchIcon" />
+        </div>
+        <div class="postoffices">
+            
+      </div>
+    </div>
+  </body>
+</html>
